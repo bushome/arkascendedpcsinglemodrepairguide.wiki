@@ -9,68 +9,82 @@ But, can happen to any mod.....since anything that interrupts the download like 
 If you are like many people and value your mod library because you have hundreds you swap between saves or you really....REALLLLLLLY don't want to have to download maps again.....well this guide will save your sanity to not have to delete every single mod by wiping out the mod folder. ( cue fanfare noises ) 
 
 DISCLAIMER: I AM IN NO WAY SHOWING THIS IMAGE TO SAY THERE IS AN ISSUE WITH THE PICTURED MOD. THIS JUST HAPPENS TO BE THE LATEST VICTIM OF THE MOD DOWNLOADING SYSTEM. THERE IS NOTHING INHERENTLY WRONG WITH THE SHOWN MOD. THAT SAID....moving along
+
 <img width="800" height="500" alt="Screenshot 2025-08-05 110229" src="https://github.com/user-attachments/assets/548721b8-0fa5-4771-9f2a-4967bd7ae416" />
 
 ***
 
-1. First off, you are going to need a program called Notepad++ for direct editing of the json library. https://notepad-plus-plus.org/downloads/ ( sure you can do this with a text file but less prone to making....mistakes with proper formatting )
+**1. First off, you are going to need a program called Notepad++ for direct editing of the json library. https://notepad-plus-plus.org/downloads/ ( sure you can do this with a text file but less prone to making....mistakes with proper formatting )**
 
-1. Once you have that downloaded, you'll need a plugin within the software called json tools ( it's not really needed but makes reading the json soooooo much easier ).   
+**2. Once you have that downloaded, you'll need a plugin within the software called json tools ( it's not really needed but makes reading the json soooooo much easier ).**
 
-4. So at the top, click on plugins and select Plugins admin.
+**3. So at the top, click on plugins and select Plugins admin.**
+
+
 <img width="934" height="211" alt="Screenshot 2025-08-04 223109" src="https://github.com/user-attachments/assets/039c278b-523d-4999-9a22-8d5920c5a162" />
 
-5. Scroll through the list and find Json Tools
+
+**4. Scroll through the list and find Json Tools**
+
+
 <img width="826" height="481" alt="Screenshot 2025-08-04 223129" src="https://github.com/user-attachments/assets/4bf9477e-bb6f-4518-8776-16caa6281053" />
 
-6. Click on install. It will reload Notepad++ now with the plugin installed.
+
+**5. Click on install. It will reload Notepad++ now with the plugin installed.**
+
+
 <img width="867" height="537" alt="Screenshot 2025-08-04 223141" src="https://github.com/user-attachments/assets/a3b79b73-f9e0-480e-bcf0-fbc6b4060e9e" />
 
-6. Go ahead and close ark if it's running....
 
-7. Now comes the fun part...
+***
 
-Go up to File, Open, and navigate to your ModUserData folder and select the library.json file. It will be under
+**6. Go ahead and close ark if it's running....Now comes the fun part**
 
-Steam: 
-\SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374\ModUserData\
+> Go up to File, Open, and navigate to your ModUserData folder and select the library.json file. It will be under
 
-Microsoft store:
-\XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374\ModUserData\
+> Steam: 
+> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374\ModUserData\
 
-Once opened you'll have the mess that's displayed as the attached. Yuck!
+> Microsoft store:
+> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374\ModUserData\
 
-<img width="1918" height="800" alt="Screenshot 2025-08-04 222953" src="https://github.com/user-attachments/assets/66aa0961-32db-4066-9018-19e50fd81de0" />
+> Once opened you'll have the mess that's displayed as the attached. Yuck!
 
-8. Go up to json tools under plugins and select "Pretty print current Json file"...and it will do just that. Break it out into a nice organized easy to read format.
+<img width="1080" height="600" alt="Screenshot 2025-08-04 222953" src="https://github.com/user-attachments/assets/66aa0961-32db-4066-9018-19e50fd81de0" />
+
+***
+
+**7. Go up to json tools under plugins and select "Pretty print current Json file"...and it will do just that. Break it out into a nice organized easy to read format.**
 
 <img width="1885" height="675" alt="Screenshot 2025-08-04 223241" src="https://github.com/user-attachments/assets/b46e56a3-245e-4da0-a150-5395f6312cf2" />
 
-9. Next, to locate the mod entry in the the json library code below. Go up to Search, Find tab, then enter either the name of the mod or it's project id from CurseForge's website in the search box click find next. 
+***
+
+**8. Next, to locate the mod entry in the the json library code below. Go up to Search, Find tab, then enter either the name of the mod or it's project id from CurseForge's website in the search box click find next.**
 
 <img width="1370" height="746" alt="Screenshot 2025-08-04 231844" src="https://github.com/user-attachments/assets/a0b8b9c6-d273-4267-bc72-ba5d4ab710c0" />
 
-Take note the mod's identifier information is located at the very top of the section entry. The pathOnDisk is the important bit there as that is what the mod should be stored under on your hard drive. So once the proper section is located, you need to check and see if the actual file folder exists. If it does not then you are going to need to manually purge this mod entry out of your library to get the game to a state to be able to re-install it properly. So go to the following directories and search for the mod folder number identified under the pathOnDisk field after 83374/
+**Take note the mod's identifier information is located at the very top of the section entry. The pathOnDisk is the important bit there as that is what the mod should be stored under on your hard drive. So once the proper section is located, you need to check and see if the actual file folder exists. If it does not then you are going to need to manually purge this mod entry out of your library to get the game to a state to be able to re-install it properly. So go to the following directories and search for the mod folder number identified under the pathOnDisk field after 83374/**
 
-For steam: 
-\SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374\Mods\
+> For steam:
+> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374\Mods\
 
-For the Microsoft store:
-\XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374\Mods
+> For the Microsoft store:
+> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374\Mods
 
 <img width="605" height="249" alt="Screenshot 2025-08-04 224031" src="https://github.com/user-attachments/assets/58d72f01-6e54-4606-8173-a3124b5b78db" />
 
-10. So, if the folder is not in the directory then we will proceed to deleting the entry without the need to kill the folder itself on the drive. If it is there, go ahead and delete it before proceeding to this next step. 
+***
 
-11. After finishing in the directory, go back to notepad++ and locate the beginning bracket of the mod's section. 
+**9. So, if the folder is not in the directory then we will proceed to deleting the entry without the need to kill the folder itself on the drive. If it is there, go ahead and delete it before proceeding to this next step.**
+
+**10. After finishing in the directory, go back to notepad++ and locate the beginning bracket of the mod's section. You are going to highlight everything from that bracket down to the section's ending bracket for the mod you are working with. So click once to the left of the starting bracket and scroll all the way down following the dotted line directly underneath it. The end of the mod section will be marked with a right bracket and a comma after it before the beginning of the next section.**
 
 <img width="842" height="473" alt="Screenshot 2025-08-04 224347" src="https://github.com/user-attachments/assets/17c62962-3133-422d-89f9-769ff094f029" />
 
-You are going to highlight everything from that bracket down to the section's ending bracket for the mod you are working with. So click once to the left of the starting bracket and scroll all the way down following the dotted line directly underneath it. The end of the mod section will be marked with a right bracket and a comma after it before the beginning of the next section.  
-
 <img width="1647" height="939" alt="Screenshot 2025-08-04 224433" src="https://github.com/user-attachments/assets/3f27afad-fd7b-44d3-a116-599218c54f6e" />
 
-12. While holding shift, click once to the right of the ending bracket with the comma after it. That will select all contents of the mod's library entry. Now, press the backspace key. POOF!...Broken mod entry deleted. Now Save the file, close Notepad++ and re-open Ark Acended. The single mod will now be purged from your proverbial hair to go about pulling it out again should it once again fail. 
+**11. While holding shift, click once to the right of the ending bracket with the comma after it. That will select all contents of the mod's library entry. Now, press the backspace key. POOF!...Broken mod entry deleted. Now Save the file, close Notepad++ and re-open Ark Acended. The single mod will now be purged from your proverbial hair to go about pulling it out again should it once again fail.**
 
 <img width="1612" height="864" alt="Screenshot 2025-08-04 224511" src="https://github.com/user-attachments/assets/0a299b33-7caf-452f-964f-684f3a4b53e4" />
 

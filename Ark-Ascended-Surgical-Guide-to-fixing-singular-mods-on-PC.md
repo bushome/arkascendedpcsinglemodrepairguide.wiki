@@ -43,10 +43,10 @@ DISCLAIMER: I AM IN NO WAY SHOWING THIS IMAGE TO SAY THERE IS AN ISSUE WITH THE 
 > Go up to File, Open, and navigate to your ModUserData folder and select the library.json file. It will be under
 
 > Steam: 
-> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374\ModUserData\
+> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\ModsUserData\83374
 
 > Microsoft store:
-> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374\ModUserData\
+> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\\ModsUserData\83374
 
 > Once opened you'll have the mess that's displayed as the attached. Yuck!
 
@@ -67,10 +67,10 @@ DISCLAIMER: I AM IN NO WAY SHOWING THIS IMAGE TO SAY THERE IS AN ISSUE WITH THE 
 **Take note the mod's identifier information is located at the very top of the section entry. The pathOnDisk is the important bit there as that is what the mod should be stored under on your hard drive. So once the proper section is located, you need to check and see if the actual file folder exists. If it does not then you are going to need to manually purge this mod entry out of your library to get the game to a state to be able to re-install it properly. So go to the following directories and search for the mod folder number identified under the pathOnDisk field after 83374/**
 
 > For steam:
-> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374\Mods\
+> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374
 
 > For the Microsoft store:
-> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374\Mods
+> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374
 
 <img width="605" height="249" alt="Screenshot 2025-08-04 224031" src="https://github.com/user-attachments/assets/58d72f01-6e54-4606-8173-a3124b5b78db" />
 

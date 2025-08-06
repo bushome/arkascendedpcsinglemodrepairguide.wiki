@@ -1,7 +1,3 @@
-# Ark Ascended Surgical Guide to fixing singular mods
-
-***
-
 This most often is going to apply to those pesky custom cosmetic mods that download in the background and for whatever reason break to the point you can't uninstall the thing without needing to wipe your entire mod directory, the install button is there but fails to install or misbehaves to all points of frustration wanting to toss your pc out a third story window....
 
 But, can happen to any mod.....since anything that interrupts the download like an old dialup modem phone call.....causes issues ( the folks who remember this know what I'm talking about. Dang I feel old....) It's not the modders or mod's fault....it's the download system and lack of resumption mechanism built into the client......take a page from the old pros

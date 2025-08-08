@@ -82,11 +82,11 @@ Once opened you'll have the mess that's displayed as the attached. Yuck!
 
 <img width="842" height="473" alt="Screenshot 2025-08-04 224347" src="https://github.com/user-attachments/assets/17c62962-3133-422d-89f9-769ff094f029" />
 
-<img width="1647" height="939" alt="Screenshot 2025-08-04 224433" src="https://github.com/user-attachments/assets/3f27afad-fd7b-44d3-a116-599218c54f6e" />
+<img width="1647" height="739" alt="Screenshot 2025-08-04 224433" src="https://github.com/user-attachments/assets/3f27afad-fd7b-44d3-a116-599218c54f6e" />
 
 **11. While holding shift, click once to the right of the ending bracket with the comma after it. That will select all contents of the mod's library entry. Now, press the backspace key. POOF!...Broken mod entry deleted. Now Save the file, close Notepad++ and re-open Ark Acended. The single mod will now be purged from your proverbial hair to go about pulling it out again should it once again fail.**
 
-<img width="1612" height="864" alt="Screenshot 2025-08-04 224511" src="https://github.com/user-attachments/assets/0a299b33-7caf-452f-964f-684f3a4b53e4" />
+<img width="1612" height="664" alt="Screenshot 2025-08-04 224511" src="https://github.com/user-attachments/assets/0a299b33-7caf-452f-964f-684f3a4b53e4" />
 
 ***
 # MANUALLY ADDING MODS TO YOUR LIBRARY
@@ -134,7 +134,7 @@ If you have no other mods to put in then you are done editing the json library f
 **Part 2**
 
 Extract or drag and drop the folder containing the mod's assets into the mods directory ( careful not to accidentally drop it into another mod's folder.....that won't work ). The name of the folder for the mod MUST match the folder ID number from the pathOnDisk line for it's respective mod entry you added in the library.json file. Once that is finished, you are all done. Launch the game and you will see the mod's listed in your installed mods. 
-<img width="1442" height="983" alt="Screenshot 2025-08-07 215014" src="https://github.com/user-attachments/assets/d91204e6-5675-4f78-9648-59a61b68ce31" />
+<img width="1442" height="683" alt="Screenshot 2025-08-07 215014" src="https://github.com/user-attachments/assets/d91204e6-5675-4f78-9648-59a61b68ce31" />
 
 
 ***

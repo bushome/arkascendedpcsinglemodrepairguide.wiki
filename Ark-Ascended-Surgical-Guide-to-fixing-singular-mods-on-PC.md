@@ -48,7 +48,7 @@ DISCLAIMER: I AM IN NO WAY SHOWING THIS IMAGE TO SAY THERE IS AN ISSUE WITH THE 
 > Microsoft store:
 > \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\\ModsUserData\83374
 
-> Once opened you'll have the mess that's displayed as the attached. Yuck!
+Once opened you'll have the mess that's displayed as the attached. Yuck!
 
 <img width="1080" height="600" alt="Screenshot 2025-08-04 222953" src="https://github.com/user-attachments/assets/66aa0961-32db-4066-9018-19e50fd81de0" />
 

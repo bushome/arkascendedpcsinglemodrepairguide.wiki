@@ -88,6 +88,8 @@ Once opened you'll have the mess that's displayed as the attached. Yuck!
 
 <img width="1612" height="664" alt="Screenshot 2025-08-04 224511" src="https://github.com/user-attachments/assets/0a299b33-7caf-452f-964f-684f3a4b53e4" />
 
+Now if for whatever reason your mods don't load in the game.....you probably missed a comma or a parethesis someplace in your copy pasting. Select all the code in the library and punch it into here -> https://jsonlint.com/  click validate. If there is an error it will tell you on what line it is. Most common will one of the two above. If you got a little overzealous may have clipped off a line quote too. 
+
 ***
 # MANUALLY ADDING MODS TO YOUR LIBRARY
 
@@ -138,6 +140,7 @@ If you have no other mods to put in then you are done editing the json library f
 Extract or drag and drop the folder containing the mod's assets into the mods directory ( careful not to accidentally drop it into another mod's folder.....that won't work ). The name of the folder for the mod MUST match the folder ID number from the pathOnDisk line for it's respective mod entry you added in the library.json file. Once that is finished, you are all done. Launch the game and you will see the mod's listed in your installed mods. 
 <img width="1442" height="683" alt="Screenshot 2025-08-07 215014" src="https://github.com/user-attachments/assets/d91204e6-5675-4f78-9648-59a61b68ce31" />
 
+Now if for whatever reason your mods don't load in the game.....you probably missed a comma or a parethesis someplace in your copy pasting. Select all the code in the library and punch it into here -> https://jsonlint.com/  click validate. If there is an error it will tell you on what line it is. Most common will one of the two above. If you got a little overzealous may have clipped off a line quote too. 
 
 ***
 

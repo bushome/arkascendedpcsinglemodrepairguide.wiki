@@ -89,6 +89,55 @@ DISCLAIMER: I AM IN NO WAY SHOWING THIS IMAGE TO SAY THERE IS AN ISSUE WITH THE 
 <img width="1612" height="864" alt="Screenshot 2025-08-04 224511" src="https://github.com/user-attachments/assets/0a299b33-7caf-452f-964f-684f3a4b53e4" />
 
 ***
+# MANUALLY ADDING MODS TO YOUR LIBRARY
+
+If for whatever reason you are unable to download/install mods the normal way due to a client glitch ( like the install button not doing a darn thing ), so long as you have 2 things you can get by the issue.
+
+1. A copy of the mod's latest JSON library entry which you will need to get from another player who has successfully installed the mod in their library, with the latest version. IE, install notepad++ to grab the section of code you need for this from the steps above in this wiki.....
+
+2. The mods files.....
+
+Most mods can be downloaded from Curseforge's Website from the files tab on the mods respective page. EXCEPT PREMIUM mods....for whatever silly reason since they still require client authentication of purchase to use the premium functions. Anyway, you will also need a copy of the mod folders from another player with the latest version for anything premium/freemium at this juncture.  
+
+Once you have both you can install the mod into the game and finally re-join whatever server or save you were playing on. 
+
+You will be working under two directories
+
+**For steam:**
+> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\Mods\83374  This is where your mod folders are installed
+
+> \SteamLibrary\steamapps\common\ARK Survival Ascended\ShooterGame\Binaries\Win64\ShooterGame\ModsUserData\83374  This is where your library.json file is
+
+**For the Microsoft store:**
+> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\Mods\83374   This is where your mod folders are installed
+
+> \XboxGames\ARK- Survival Ascended\Content\ShooterGame\Binaries\WinGDK\ShooterGame\ModsUserData\83374   This is where your library.json file is
+
+**Part 1**
+
+With your library.json open in notepad++ ( using the pretty print function from the json tools plugin if you haven't already done so ), scroll alllll the way to the bottom and locate the last parenthesis of the last mod section in the library. 
+
+_**( Note, if you don't have ANY mods installed your library will be blank with just the installed mods wording at the top. 
+<img width="436" height="151" alt="Screenshot 2025-08-08 022435" src="https://github.com/user-attachments/assets/15778650-ba75-4f9e-ab6c-0e17acfdf7d7" />
+
+In that case, you will need to place your cursor between the [] and press enter....twice...before pasting any mod entries into your library on the empty line you just made.)**_
+
+Otherwise your library will look like the below at the very bottom....
+<img width="1423" height="830" alt="Screenshot 2025-08-08 022419" src="https://github.com/user-attachments/assets/7cce86af-0196-41fa-82e1-9185551dc6fd" />
+
+Now, to the immediate right of that parenthesis add a comma, NO SPACES. Then, press enter to create a new line and paste the mod coding you got from ( insert dubious player name here ). If you had no mods installed as mentioned in the note above then you are just pasting in the code the same way without the need to add a comma to anything first.
+
+Each additional mod you are adding will need to have a comma added to the previous mod entry's last parenthesis before making a new line to paste in an additional mod as this differentiates each mod to the game as it reads the library file. And missing commas in json makes for very unhappy applications.....don't ask me how I know this.......
+
+If you have no other mods to put in then you are done editing the json library file. Save the changes and close notepad++   
+
+**Part 2**
+
+Extract or drag and drop the folder containing the mod's assets into the mods directory ( careful not to accidentally drop it into another mod's folder.....that won't work ). The name of the folder for the mod MUST match the folder ID number from the pathOnDisk line for it's respective mod entry you added in the library.json file. Once that is finished, you are all done. Launch the game and you will see the mod's listed in your installed mods. 
+<img width="1442" height="983" alt="Screenshot 2025-08-07 215014" src="https://github.com/user-attachments/assets/d91204e6-5675-4f78-9648-59a61b68ce31" />
+
+
+***
 
 # PREVENTING MOD FAILURE IN THE FIRST PLACE
 

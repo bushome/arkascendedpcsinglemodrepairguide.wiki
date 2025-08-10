@@ -105,7 +105,7 @@ If for whatever reason you are unable to download/install mods the normal way du
 
 Most mods can be downloaded from Curseforge's Website from the files tab on the mods respective page. For clients, you want the zip file ending with WINDOWS, not windows server. Unless you are quite literally installing this on a server. The folders will contain the mods name only so you will need to create a folder under the ShooterGame\Mods\83374 parent directory with the same ID number as found on the pathOnDisk line for the mod's json entry to drop the zip contents into.
 
-PREMIUM mods cannot be downloaded off the Curseforge website....for whatever silly reason since they still require client authentication of purchase to use the premium functions. Anyway, you will also need a copy of the mod folders from another player for those with the latest version for anything premium/freemium at this juncture.  
+PREMIUM mods cannot be downloaded off the Curseforge website....for whatever silly reason since they still require client authentication of purchase to use the premium functions or join a server running the mod/map. Anyway, you will also need a copy of the mod folders from another player for those with the latest version for anything premium/freemium at this juncture.  
 
 Once you have both you can install the mod into the game and finally re-join whatever server or save you were playing on. 
 

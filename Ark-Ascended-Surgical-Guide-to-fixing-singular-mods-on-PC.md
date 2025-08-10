@@ -74,7 +74,8 @@ Once opened you'll have the mess that's displayed as the attached. Yuck!
 
 <img width="605" height="249" alt="Screenshot 2025-08-04 224031" src="https://github.com/user-attachments/assets/58d72f01-6e54-4606-8173-a3124b5b78db" />
 
-Now in the case of broken/invalid files there may not be a path on disk and the status of the mod will say broken or invalid. In that case you will need to refer to the iD line under "details" that contains the projects ID number and search the mods directory for a mod containing that. 
+Now in the case of broken/invalid files there may not be a path on disk and the status of the mod will say broken or invalid. In that case you will need to refer to the iD line under "details" that contains the projects ID number and search the mods directory for a mod containing that.
+
 <img width="391" height="100" alt="Screenshot 2025-08-10 134913" src="https://github.com/user-attachments/assets/4ddcd432-a865-4c0b-a601-929ba02155e2" />
 
 ***
